@@ -476,6 +476,8 @@
   .dp-close:hover,.dp-close:focus-visible{color:var(--lime);}
   .dp-card.sheet{background:#1A1D2B; border-radius:20px; padding:18px 20px; justify-content:flex-start; box-shadow:0 20px 40px -20px rgba(20,18,14,.5);}
   .dp-menu{position:absolute; left:-9999px;}
+  .proj-title a{text-decoration:none; border-bottom:1px solid transparent; transition:border-color .2s;}
+  .proj-title a:hover,.proj-title a:focus-visible{border-bottom-color:var(--ink);}
 </style>
 <script>(function(){try{var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl'),ok=!!g;if(g){var x=g.getExtension('WEBGL_debug_renderer_info'),r=x?String(g.getParameter(x.UNMASKED_RENDERER_WEBGL)):'';if(/swiftshader|llvmpipe|software|basic render/i.test(r))ok=false;}if(!ok&&!/depot=force/.test(location.search))document.documentElement.className+=' no3d';}catch(e){document.documentElement.className+=' no3d';}})();</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
@@ -777,9 +779,33 @@
 </section>
 </main>
 
+<section id="blog" class="wrap-section">
+  <div class="wrap reveal">
+    <span class="sec-label">06 / Blog</span>
+    <h2 class="sec-title">Notes from the field.</h2>
+    <div class="proj-grid">
+      <article class="proj-card">
+        <span class="proj-eyebrow">Metrics &amp; Marketing / Sep 19, 2026</span>
+        <h3 class="proj-title"><a href="/blog/engagement-metrics-vanity-numbers/">Engagement Is the Most Overrated Metric in Marketing, and the Data Finally Proves It</a></h3>
+        <p class="proj-desc">Most of what gets reported as engagement was never a reliable signal. Here's what the 2026 data actually shows.</p>
+      </article>
+      <article class="proj-card">
+        <span class="proj-eyebrow">AI &amp; Content / Aug 31, 2026</span>
+        <h3 class="proj-title"><a href="/blog/ai-content-stopped-working/">Everyone's Using AI for Content. That's Exactly Why It Stopped Working.</a></h3>
+        <p class="proj-desc">Platforms quietly started suppressing generic AI content in 2026. Most brands still haven't noticed.</p>
+      </article>
+      <article class="proj-card">
+        <span class="proj-eyebrow">Sales &amp; Marketing / Aug 29, 2026</span>
+        <h3 class="proj-title"><a href="/blog/sales-and-social-media-marketing-one-job/">Why Sales and Social Media Marketing Should Be One Job, Not Two</a></h3>
+        <p class="proj-desc">Splitting content and closing into two disconnected jobs quietly kills growth.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="talk">
   <div class="wrap reveal">
-    <span class="sec-label">06 / Contact</span>
+    <span class="sec-label">07 / Contact</span>
     <h2 class="talk-h">Let's build <span class="lime-mark">something.</span></h2>
     <p class="talk-sub">Have a project or need help? Fill out the form, or reach out directly.</p>
 
